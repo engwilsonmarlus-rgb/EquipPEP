@@ -251,7 +251,7 @@
       rec.forEach(function (r) { t.rec += r.valor; });
       for (var k = 0; k < MAXL; k++) {
         var l = lin[k], rr = 21 + k;
-        s.v('A' + rr, l ? serial(l.data) : '').v('B' + rr, l ? l.projeto : '').v('C' + rr, l ? l.cliente : '')
+        s.v('A' + rr, l ? serial(l.data) : '').v('B' + rr, '').v('C' + rr, '') /* projeto/cliente só na previsão */
           .v('D' + rr, l && l.diaria ? l.diaria : '')
           .f('E' + rr, l && l.diaria ? valorDiaria(l.diaria) : '')
           .v('F' + rr, l && l.comb ? l.comb.classe : '').v('G' + rr, l && l.comb ? r2(Number(l.comb.valor)) : '')
